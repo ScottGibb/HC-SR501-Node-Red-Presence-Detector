@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.7.2](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.7.1...v1.7.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** bump env_logger from 0.11.11 to 0.11.12 ([4304a4b](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/4304a4b1edfa2fe8d0e417e9f56dc5ff127f7a49))
+* **deps:** bump log from 0.4.34 to 0.4.35 ([778a348](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/778a348e7c9d00b6b8359c64c56e7bf532392eb8))
+* **deps:** bump serde_json from 1.0.151 to 1.0.154 ([a5aff12](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/a5aff12162ffbdb19bc9619030b21f410841dae4))
+
 ## [1.7.1](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.7.0...v1.7.1) (2026-09-06)
 
 
