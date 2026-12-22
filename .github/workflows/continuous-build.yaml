@@ -33,3 +33,27 @@ jobs:
         run: |
           source "$HOME"/.cargo/env
           cargo build --no-default-features --features prod
+
+  CrossBuild:
+    name: Cross-compile for Raspberry Pi (ARM64)
+    runs-on: ubuntu-latest
+    container: rust:bookworm
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Install ARM64 toolchain and OpenSSL
+        run: |
+          dpkg --add-architecture arm64
+          apt-get update
+          apt-get install -y --no-install-recommends \
+            cmake gcc-aarch64-linux-gnu libc6-dev-arm64-cross libssl-dev:arm64
+          rustup target add aarch64-unknown-linux-gnu
+      - name: Cargo Build Prod
+        env:
+          CARGO_TARGET_AARCH64_UNKNOWN_LINUX_GNU_LINKER: aarch64-linux-gnu-gcc
+          # Use ARM64 OpenSSL for the target and native libraries for build scripts.
+          PKG_CONFIG_SYSROOT_DIR_aarch64_unknown_linux_gnu: /
+          PKG_CONFIG_LIBDIR_aarch64_unknown_linux_gnu: /usr/lib/aarch64-linux-gnu/pkgconfig
+        run: |
+          cargo build --locked --release --no-default-features --features prod \
+            --target aarch64-unknown-linux-gnu
