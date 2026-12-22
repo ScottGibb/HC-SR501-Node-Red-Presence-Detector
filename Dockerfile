@@ -1,5 +1,5 @@
 # Stage 1: Build the application
-FROM rust:bookworm@sha256:ee8a3230f0354f37138a93947f3e75893448215e160623e125340aa2da114b1d AS builder
+FROM rust:bookworm AS builder
 
 RUN USER=root cargo new --bin app
 WORKDIR /app
@@ -19,7 +19,7 @@ RUN cargo build --release --no-default-features --features=prod && cargo build -
 
 
 # Stage 2: Create the runtime image
-FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c AS prod
+FROM debian:bookworm-slim AS prod
 RUN apt-get update && apt-get install --no-install-recommends -y \
     openssl=3.0.* \
     libssl-dev=3.0.* && \
@@ -30,7 +30,7 @@ COPY --from=builder /app/target/release/presence-detector /usr/local/bin/presenc
 CMD ["presence-detector"]
 
 # Stage 3: Create the development image
-FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c AS dev
+FROM debian:bookworm-slim AS dev
 RUN apt-get update && apt-get install --no-install-recommends -y \
     openssl=3.0.* \
     libssl-dev=3.0.* \
