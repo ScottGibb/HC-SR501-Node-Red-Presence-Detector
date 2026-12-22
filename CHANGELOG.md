@@ -2,7 +2,6 @@
 
 ## [1.7.1](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.7.0...v1.7.1) (2026-09-06)
 
-
 ### Bug Fixes
 
 * docker build output ([613f21e](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/613f21e3334047e3d051985925f8363ae609fb06))
@@ -11,11 +10,9 @@
 
 ## [1.7.0](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.6.0...v1.7.0) (2026-09-06)
 
-
 ### Features
 
 * add Docker Builder ([330fd7f](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/330fd7f4977b63e42bbf7b4a19e662b1ee53c63c))
-
 
 ### Bug Fixes
 
@@ -28,11 +25,9 @@
 
 ## [1.6.0](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.5.1...v1.6.0) (2026-06-08)
 
-
 ### Features
 
 * add Home assistant discovery ([abc6805](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/abc680564756199910d087dd37eb1ec752aabd90))
-
 
 ### Bug Fixes
 
