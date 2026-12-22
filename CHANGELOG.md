@@ -2,7 +2,6 @@
 
 ## [1.7.2](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.7.1...v1.7.2) (2026-12-22)
 
-
 ### Bug Fixes
 
 * **deps:** bump chrono from 0.4.45 to 0.4.46 ([90390d0](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/90390d0acc769f6231e3ffd06d59e8a633dcd5a5))
