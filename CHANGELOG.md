@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.7.2](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.7.1...v1.7.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump chrono from 0.4.45 to 0.4.46 ([90390d0](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/90390d0acc769f6231e3ffd06d59e8a633dcd5a5))
+* **deps:** bump env_logger from 0.11.11 to 0.11.12 ([4304a4b](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/4304a4b1edfa2fe8d0e417e9f56dc5ff127f7a49))
+* **deps:** bump env_logger from 0.11.12 to 0.11.13 ([3e001c2](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/3e001c2d4a4782f8471a6882a55053ab3209c2e2))
+* **deps:** bump log from 0.4.34 to 0.4.35 ([778a348](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/778a348e7c9d00b6b8359c64c56e7bf532392eb8))
+* **deps:** bump serde_json from 1.0.151 to 1.0.154 ([a5aff12](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/a5aff12162ffbdb19bc9619030b21f410841dae4))
+* **deps:** bump serde_json from 1.0.154 to 1.0.157 ([a0c214c](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/a0c214ce71f8195f07edb04d1cd61964e51bc5e5))
+* **docker:** keep readable Bookworm base image tags ([4d70b1a](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/4d70b1a203f9d5d22716170a3b1e82d39d999ba2))
+* **docker:** pin Bookworm images and constrain OpenSSL and Git updates ([32373ed](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/32373edaa3f505a3bed8d28db4c508f03029aa33))
+
 ## [1.7.1](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.7.0...v1.7.1) (2026-09-06)
 
 ### Bug Fixes
