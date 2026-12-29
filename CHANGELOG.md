@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.3](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.7.2...v1.7.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** bump paho-mqtt from 0.14.0 to 0.14.2 ([903c0b1](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/commit/903c0b1b0a65ab27febd995d845b3b1b61a5bdf8))
+
 ## [1.7.2](https://github.com/ScottGibb/HC-SR501-Node-Red-Presence-Detector/compare/v1.7.1...v1.7.2) (2026-12-22)
 
 ### Bug Fixes
